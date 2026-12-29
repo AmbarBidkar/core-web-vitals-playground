@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root { color-scheme: light dark; }
+
+@theme {
+  --font-sans: "Schibsted Grotesk Variable", system-ui, sans-serif;
+  --font-serif: "Source Serif 4 Variable", Georgia, serif;
+  --font-mono: "Spline Sans Mono Variable", ui-monospace, monospace;
+  --color-page: light-dark(#e9edf2, #0f141b);
+  --color-panel: light-dark(#fbfcfd, #171d26);
+  --color-line: light-dark(#c9d1dc, #313b49);
+  --color-ink: light-dark(#17202b, #e6ebf2);
+  --color-dim: light-dark(#55606f, #9ba7b8);
+  --color-accent: light-dark(#1d3f72, #a9c7f5);
+  --color-on-accent: light-dark(#ffffff, #0f141b);
+  /* Ratings only. Never used to tell series apart. */
+  --color-good: light-dark(#17663f, #67d6a3);
+  --color-warn: light-dark(#875000, #edb65f);
+  --color-bad: light-dark(#b3261e, #ff8f85);
+  /* Chart series, checked for color-blind separation on the panel color. */
+  --color-one: light-dark(#2a78d6, #3987e5);
+  --color-two: light-dark(#d55181, #d55181);
+  --color-three: light-dark(#4a3aa7, #9085e9);
+  /* The mock site inside the phone frame, which is always light. */
+  --color-site: #ffffff;
+  --color-site-ink: #1c1c1c;
+  --color-site-dim: #5c5c5c;
+  --color-site-gap: #ececec;
+}
+
+body { background: var(--color-page); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+button, input[type="range"] { cursor: pointer; }
+input[type="range"], input[type="checkbox"], input[type="radio"] { accent-color: var(--color-accent); }
